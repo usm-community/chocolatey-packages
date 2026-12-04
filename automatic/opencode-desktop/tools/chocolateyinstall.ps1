@@ -1,12 +1,12 @@
 ﻿$ErrorActionPreference = 'Stop';
-$url = 'https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-win-x64.exe'
+$url = 'https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-win-x64.exe'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
   url64bit       = $url
   softwareName   = 'OpenCode*'
-  checksum64     = '13da6af6d1db8b067378b1183c5d2de1433915dd5124482d94e5e348ec667735'
+  checksum64     = '7c04e403e888274099c99e2b6c7e92aa56e840be54d839f13f0931c5c5b94fbb'
   checksumType64 = 'sha256'
   silentArgs     = '/S'
   validExitCodes = @(0)
