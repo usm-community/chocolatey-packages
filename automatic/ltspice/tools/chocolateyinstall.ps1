@@ -6,7 +6,7 @@ $packageArgs = @{
   fileType       = 'MSI'
   url64          = $url64
   softwareName   = 'LTspice*'
-  checksum64     = 'F22163F15420E43A2D5C66440E038EF031A9F019A181F396B95EDCEF5EEBC357'
+  checksum64     = '33B68384DA4B8133C31867097374A1DAB3E7B86040544A0D2F2E5CA7385E2E20'
   checksumType64 = 'sha256'
   silentArgs     = 'AI_INSTALLPERUSER=0 /quiet'
 }
