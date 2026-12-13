@@ -1,12 +1,12 @@
 ﻿$ErrorActionPreference = 'Stop';
-$url = 'http://jeanmarie.biansan.free.fr/telechargement/lazarus/optgeo/3.04/installateuroptgeo_3.04.exe'
+$url = 'http://jeanmarie.biansan.free.fr/telechargement/lazarus/optgeo/4.00/installateuroptgeo_4.00.exe'
 
 $packageArgs = @{
   packageName  = $packageName
   softwareName = 'optgeo*'
   fileType     = 'exe'
   url          = $url
-  checksum     = '64e7e0a247362f90b28f047642397eb96189bd56dae335dd0c6ec49d58932a23'
+  checksum     = '0c55628d2302ba252cf64d585000b924a84a87d19fb389860c9c476c526cb5ec'
   checksumType = 'sha256'
   silentArgs   = '/VERYSILENT /NORESTART'
 }
