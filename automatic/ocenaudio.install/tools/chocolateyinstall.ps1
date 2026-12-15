@@ -3,7 +3,7 @@
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   url64          = 'https://www.ocenaudio.com/downloads/index.php/ocenaudio_windows64.exe'
-  checksum64     = '819D3092849C5FB31935B98EEBB37CBF901ED4DE2462499F553A485B45B0D2A8'
+  checksum64     = 'DFCD0D4638EF179B925901D65B72A566C33599F41011517A5079CBFFC2990958'
   checksumType64 = 'sha256'
   silentArgs     = "/allusers /S"
 }
