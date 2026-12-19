@@ -4,7 +4,7 @@
   <metadata>
     <!-- == PACKAGE SPECIFIC SECTION == -->
     <id>gmsh</id>
-    <version>4.15.2</version>
+    <version>5.0.0</version>
     <packageSourceUrl>https://github.com/usm-community/chocolatey-packages/tree/main/automatic/gmsh</packageSourceUrl>
     <owners>overage, gfe</owners>
     <!-- ============================== -->
