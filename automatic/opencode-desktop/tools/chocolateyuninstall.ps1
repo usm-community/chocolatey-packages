@@ -12,7 +12,13 @@ $packageArgs = @{
 
 if ($key.Count -eq 1) {
   $key | ForEach-Object {
-    $packageArgs['file'] = "$($_.UninstallString)"
+    # The UninstallString is a quoted path plus arguments (e.g. "...\Uninstall OpenCode.exe" /currentuser), so split them
+    if ($_.UninstallString -match '^"([^"]+)"\s*(.*)$') {
+      $packageArgs['file'] = $Matches[1]
+      $packageArgs['silentArgs'] = "$($Matches[2]) /S".Trim()
+    } else {
+      $packageArgs['file'] = "$($_.UninstallString)"
+    }
     Uninstall-ChocolateyPackage @packageArgs
   }
 } elseif ($key.Count -eq 0) {
